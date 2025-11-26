@@ -1,0 +1,2 @@
+net.ayoub.ext.DaoImplV2
+net.ayoub.metier.MetierImpl
